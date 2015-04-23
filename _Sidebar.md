@@ -14,9 +14,9 @@
 
 ### 1-to-1 Devices
 * [Claims](https://github.com/academies-trust/fox-api/wiki/Claims)
-* [DeviceSchemes](https://github.com/academies-trust/fox-api/wiki/DeviceSchemes)
 * [Devices](https://github.com/academies-trust/fox-api/wiki/Devices)
-* [Insurances](https://github.com/academies-trust/fox-api/wiki/Insurances)
+	* [DeviceSchemes](https://github.com/academies-trust/fox-api/wiki/DeviceSchemes)
+		* [Insurances](https://github.com/academies-trust/fox-api/wiki/Insurances)
 
 ### Modules
 * [Modules](https://github.com/academies-trust/fox-api/wiki/Modules)
