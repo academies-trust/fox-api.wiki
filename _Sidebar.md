@@ -31,6 +31,7 @@
 			* [MarkingSchemes](https://github.com/academies-trust/fox-api/wiki/MarkingSchemes)
 				* [Gradings](https://github.com/academies-trust/fox-api/wiki/Gradings)
 		* [Help](https://github.com/academies-trust/fox-api/wiki/Help)
+			* [HelpContent](https://github.com/academies-trust/fox-api/wiki/HelpContent)
 		* [Notices](https://github.com/academies-trust/fox-api/wiki/Notices)
 		* [Notifications](https://github.com/academies-trust/fox-api/wiki/Notifications)
 		* [Resources](https://github.com/academies-trust/fox-api/wiki/Resources)
