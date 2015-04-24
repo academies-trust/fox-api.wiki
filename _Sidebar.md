@@ -6,6 +6,7 @@
 ### Organizational
 * [Groups](https://github.com/academies-trust/fox-api/wiki/Groups)
 	* [Classes](https://github.com/academies-trust/fox-api/wiki/Classes)
+		* [Subjects](https://github.com/academies-trust/fox-api/wiki/Subjects)
 	* [Permissions](https://github.com/academies-trust/fox-api/wiki/Permissions)
 * [Roles](https://github.com/academies-trust/fox-api/wiki/Roles)
 * [Sites](https://github.com/academies-trust/fox-api/wiki/Sites)
