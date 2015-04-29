@@ -24,12 +24,12 @@
 	* [Posts](https://github.com/academies-trust/fox-api/wiki/Posts)
 		* [Articles](https://github.com/academies-trust/fox-api/wiki/Articles)
 		* [Behaviours](https://github.com/academies-trust/fox-api/wiki/Behaviours)
-			* [Behaviour Models](https://github.com/academies-trust/fox-api/wiki/BehaviourModels)
+			* [Behaviour-Models](https://github.com/academies-trust/fox-api/wiki/BehaviourModels)
 		* [Comments](https://github.com/academies-trust/fox-api/wiki/Comments)
 		* [Events](https://github.com/academies-trust/fox-api/wiki/Events)
 			* [Lessons](https://github.com/academies-trust/fox-api/wiki/Lessons)
 		* [Feedbacks](https://github.com/academies-trust/fox-api/wiki/Feedbacks)
-			* [MarkingSchemes](https://github.com/academies-trust/fox-api/wiki/MarkingSchemes)
+			* [Marking-Schemes](https://github.com/academies-trust/fox-api/wiki/MarkingSchemes)
 				* [Gradings](https://github.com/academies-trust/fox-api/wiki/Gradings)
 		* [Help](https://github.com/academies-trust/fox-api/wiki/Help)
 			* [HelpContent](https://github.com/academies-trust/fox-api/wiki/HelpContent)
@@ -37,8 +37,11 @@
 		* [Notifications](https://github.com/academies-trust/fox-api/wiki/Notifications)
 		* [Resources](https://github.com/academies-trust/fox-api/wiki/Resources)
 		* [Submissions](https://github.com/academies-trust/fox-api/wiki/Submissions)
-		* [ServiceAlerts](https://github.com/academies-trust/fox-api/wiki/ServiceAlerts)
+		* [Service-Alerts](https://github.com/academies-trust/fox-api/wiki/ServiceAlerts)
 
 ### Link Resources
-* [siteUser](https://github.com/academies-trust/fox-api/wiki/siteuser)
-* [groupUser](https://github.com/academies-trust/fox-api/wiki/groupuser)
+* [site-user](https://github.com/academies-trust/fox-api/wiki/siteuser)
+* [group-user](https://github.com/academies-trust/fox-api/wiki/groupuser)
+
+## Actions
+* [join-group](https://github.com/academies-trust/fox-api/wiki/join-group)
